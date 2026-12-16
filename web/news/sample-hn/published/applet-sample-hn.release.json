@@ -1,0 +1,33 @@
+{
+  "releaseFormat": 1,
+  "appletId": "sample-hn",
+  "name": "Sample HN",
+  "version": "0.1.0",
+  "bundle": {
+    "file": "applet-sample-hn.bundle.json",
+    "sha256": "f3256b9ffcd88fee328ed337116f70cfc80367a00027a3c2bf11e00b22ecba20",
+    "size": 416503
+  },
+  "compat": {
+    "manifestSchema": 6,
+    "bundleFormat": 3,
+    "protocol": 3,
+    "adapterApi": 1,
+    "sdk": "0.0.5",
+    "tools": "0.0.5",
+    "builtAt": "2026-12-16T05:58:46Z"
+  },
+  "origins": [
+    "https://news.ycombinator.com"
+  ],
+  "capabilities": {
+    "storage": false,
+    "services": []
+  },
+  "toolchain": {
+    "node": "24.15.0",
+    "tools": "0.0.5",
+    "sdk": "0.0.5"
+  },
+  "builtAt": "2026-12-16T05:58:46Z"
+}
