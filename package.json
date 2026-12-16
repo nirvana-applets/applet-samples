@@ -1,0 +1,18 @@
+{
+  "name": "applet-samples",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.15.0"
+  },
+  "workspaces": [
+    "web/sample-example",
+    "web/news/sample-hn"
+  ],
+  "scripts": {
+    "applets": "hacklet applet applets ."
+  },
+  "dependencies": {
+    "hacklet": "0.0.5"
+  }
+}

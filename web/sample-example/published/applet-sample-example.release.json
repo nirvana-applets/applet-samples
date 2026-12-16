@@ -1,0 +1,33 @@
+{
+  "releaseFormat": 1,
+  "appletId": "sample-example",
+  "name": "Sample Example",
+  "version": "0.1.0",
+  "bundle": {
+    "file": "applet-sample-example.bundle.json",
+    "sha256": "9f8742506250f2ae1b2015e87a65c5040c52200b191a21aaa535aa9466215896",
+    "size": 416500
+  },
+  "compat": {
+    "manifestSchema": 6,
+    "bundleFormat": 3,
+    "protocol": 3,
+    "adapterApi": 1,
+    "sdk": "0.0.5",
+    "tools": "0.0.5",
+    "builtAt": "2026-12-16T05:58:46Z"
+  },
+  "origins": [
+    "https://example.com"
+  ],
+  "capabilities": {
+    "storage": false,
+    "services": []
+  },
+  "toolchain": {
+    "node": "24.15.0",
+    "tools": "0.0.5",
+    "sdk": "0.0.5"
+  },
+  "builtAt": "2026-12-16T05:58:46Z"
+}
