@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 6,
+  "id": "sample-hn",
+  "name": "Sample HN",
+  "origins": [
+    "https://news.ycombinator.com"
+  ],
+  "foreground": {
+    "kind": "web",
+    "entry": "index.html"
+  },
+  "contexts": [
+    {
+      "id": "primary",
+      "startUrl": "https://news.ycombinator.com/"
+    }
+  ],
+  "capabilities": {},
+  "build": {
+    "foreground": {
+      "entry": "src/main.ts"
+    },
+    "page": "src/page.ts"
+  }
+}
