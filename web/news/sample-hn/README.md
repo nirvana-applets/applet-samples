@@ -1,6 +1,6 @@
 # Sample HN
 
-A Hacklet applet over https://news\.ycombinator\.com. The current state is in [.specs/current.md](.specs/current.md).
+An applet over https://news\.ycombinator\.com. The current state is in [.specs/current.md](.specs/current.md).
 
 ## Build
 
@@ -11,4 +11,4 @@ npm run build
 npx hacklet applet dev install . --device <serial>
 ```
 
-Setup is described in [hacklet/factory/applets/guides/getting-started.md](hacklet/factory/applets/guides/getting-started.md).
+This applet has not been ported to the Moksha SDK yet. Its build uses the retired `hacklet` package from npm. New work follows [MStack](../../../mstack/START.md).

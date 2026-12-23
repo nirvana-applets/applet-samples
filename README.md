@@ -1,6 +1,8 @@
 # Applet samples
 
-A multi-applet repository: two [Hacklet](https://github.com/nirvanacp/hacklet) applets in nested folders, released independently from one repository. It shows the layout and gives [Moksha](https://github.com/nirvanacp/moksha) something to install from a repository, a folder or a file link.
+A multi-applet repository: two web applets in nested folders, released independently from one repository. It shows the layout and gives [Moksha](https://github.com/nirvanacp/moksha) something to install from a repository, a folder or a file link.
+
+These samples have not been ported to the Moksha SDK. They build with the retired `hacklet` package from npm. For a new applet run `npm create moksha-app@latest` and follow [MStack](mstack/START.md).
 
 | Applet | Folder | Website |
 | --- | --- | --- |

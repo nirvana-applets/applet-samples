@@ -10,7 +10,7 @@ Name Sample Example, id `sample-example`, origin https://example\.com. Created 2
 | Bundle format | 3 |
 | Protocol | 3 |
 | Page control API (`adapterApi`) | 1 |
-| `hacklet` (SDK, tools and kit) | 0.0.5 (see `hacklet/kit.json`) |
+| `hacklet` (retired SDK and tools) | 0.0.5 |
 
 ## Product scope
 
